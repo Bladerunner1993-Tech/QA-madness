@@ -1,0 +1,24 @@
+{
+  "name": "qa-madness",
+  "version": "1.0.0",
+  "description": "init",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bladerunner1993-Tech/QA-madness.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Bladerunner1993-Tech/QA-madness/issues"
+  },
+  "homepage": "https://github.com/Bladerunner1993-Tech/QA-madness#readme",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
