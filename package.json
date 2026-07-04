@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/Bladerunner1993-Tech/QA-madness#readme",
   "dependencies": {
+    "axios": "^1.18.1",
     "chalk": "^5.6.2"
   },
   "devDependencies": {
